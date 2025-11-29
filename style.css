@@ -1,0 +1,53 @@
+body {
+    /* background-image: url(./prazdnik-den-materi-eustoma-podarok-rozovyi-fon-serdechki.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; */
+
+    background: url(./prazdnik-den-materi-eustoma-podarok-rozovyi-fon-serdechki.webp) no-repeat center/cover;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Science Gothic", sans-serif;
+}
+
+.card {
+    background-color: aliceblue;
+    max-width: 400px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card-header {
+    background-color: #d36d86;
+    padding: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-body {
+    padding: 10px;
+}
+
+.card-footer {
+    background-color: #d36d86;
+    padding: 20px;
+}
+
+.card-btn {
+    background-color: beige;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 15px;
+    border: none;
+    text-transform: uppercase
+}
+
+.card-btn:hover {
+    background-color: chartreuse;
+    box-shadow: 5px 5px 7px rgb(39, 32, 32);
+    transform: scale(1.3);
+}
